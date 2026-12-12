@@ -18,10 +18,6 @@
 
 > 各專案的授權及使用限制以其資料夾內 LICENSE、README 與原作者公告為準。去識別化工具的 GitHub Pages 公開可用性尚待獨立驗證，請勿直接上傳機敏資料進行未驗證的測試。
 
-## 🎮 遊戲參考資源（未確認開源授權，不計入上列開源程式）
-
-- **[Novice Survivors（RO 風格倖存者）](遊戲參考資源/Novice%20Survivors/README.md)** — 免費同人網頁遊戲；僅收錄官方入口、技術與授權說明，未轉載遊戲程式碼或素材。
-
 ## 📁 倉庫結構
 
 ```text
@@ -39,8 +35,6 @@ good-open-source-collection/
 ├─ 遊戲特效/                   # 遊戲／即時視覺特效相關專案
 │  ├─ 像素特效與動畫-pixelfx/       # pixelfx 原始碼、繁中說明與安全檢核
 │  └─ 3D粒子特效-THREE-Particles/   # 引擎、Editor 固定子模組來源與風險報告
-├─ 遊戲參考資源/               # 未確認授權的遊戲上游參考連結
-│  └─ Novice Survivors/       # 官方入口與授權說明（非程式包）
 ├─ .github/workflows/          # 必要的自動化工作流程
 └─ README.md                   # 本專案總覽
 ```
